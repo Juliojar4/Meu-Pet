@@ -1,0 +1,10 @@
+[
+  {
+    "id": "user-001",
+    "nome_completo": "João Silva",
+    "email": "joao@email.com",
+    "telefone": "(11) 99999-9999",
+    "email_verificado": true,
+    "data_cadastro": "2024-01-15T10:00:00Z"
+  }
+]

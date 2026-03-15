@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pet-001",
+    "id_usuario": "user-001",
+    "nome": "Bella",
+    "especie": "CACHORRO",
+    "raca": "Golden Retriever",
+    "sexo": "FEMEA",
+    "data_nascimento": "2020-03-15",
+    "peso": 28.5,
+    "cor": "Dourado",
+    "url_foto": null,
+    "sobre": "Muito dócil e brincalhona",
+    "data_cadastro": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "pet-002",
+    "id_usuario": "user-001",
+    "nome": "Max",
+    "especie": "GATO",
+    "raca": "Persa",
+    "sexo": "MACHO",
+    "data_nascimento": "2021-06-20",
+    "peso": 4.2,
+    "cor": "Branco",
+    "url_foto": null,
+    "data_cadastro": "2024-01-15T10:35:00Z"
+  },
+  {
+    "id": "pet-003",
+    "id_usuario": "user-001",
+    "nome": "Luna",
+    "especie": "CACHORRO",
+    "raca": "Labrador",
+    "sexo": "FEMEA",
+    "data_nascimento": "2022-11-10",
+    "peso": 15.8,
+    "cor": "Chocolate",
+    "url_foto": null,
+    "data_cadastro": "2024-02-01T14:00:00Z"
+  }
+]
